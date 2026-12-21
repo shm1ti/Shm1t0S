@@ -6,6 +6,14 @@ ShmClassic 0.3.0 Alpha 3.2 runs on the ESP32-S3. The board draws the desktop and
 
 Standard includes File Manager, Task Manager, Settings and Shell. ShmPaint, System Monitor, Storage Monitor and Devices are installed in LittleFS.
 
+## ShmClassic in Viewer
+
+| Desktop | Shell |
+| --- | --- |
+| ![ShmClassic desktop with six application icons and the taskbar](desktop.png) | ![Shell window on the ShmClassic desktop](shell.png) |
+
+Viewer captured both frames at 240 × 135 over USB from an ESP32-S3 running the Alpha 3.2 development firmware. The installed applications can differ from Standard.
+
 ## Clean install
 
 Use an ESP32-S3 N16R8 with 16 MB flash, 8 MB octal PSRAM and native USB. Extract the Standard ZIP from Releases. Install Python 3.12 with Tk. Replace COM8 with your board's port.
